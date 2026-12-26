@@ -1,95 +1,74 @@
-# 💼 HR Analytics Dashboard – Power BI Project
+# 💼 HR Analytics Dashboard — Power BI Project
 
-Welcome to my Power BI project on **HR Analytics**.  
-This project is focused on understanding employee attrition patterns, workforce satisfaction, and salary trends through insightful data visualization and dashboarding.
+**Interactive Power BI dashboard on employee attrition, satisfaction, and salary trends — built to help HR reduce turnover with data.**
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-302b63?style=for-the-badge)
 
 ---
 
 ## 📌 Objective
 
-To build an interactive and insightful Power BI dashboard that enables HR teams to:
+Build an interactive Power BI dashboard that enables HR teams to:
 
-- Analyze employee attrition trends
+- Analyse employee attrition trends
 - Understand job satisfaction by role and department
-- Visualize salary distributions and workforce demographics
-- Take data-driven HR decisions to reduce turnover
+- Visualise salary distributions and workforce demographics
+- Take data-driven decisions to reduce turnover
 
----
+## 🎥 Live Demo
 
-## 📷 Dashboard Preview
-
-Example:  
-![HR Dashboard Preview](hr_dashbaord.PNG)
-
----
+▶️ [Watch the dashboard demo video](hr_analytics_live_demo.mp4)
 
 ## 📊 Dataset
 
-- **📁 Dataset:** [Download HR_Analytics.csv](HR_Analytics.csv)
-- **Rows:** ~1400 employee records  
-- **Columns Include:**
-  - Employee Demographics (Age, Gender, Marital Status)
-  - Work Experience (Years at Company, Job Role)
-  - Satisfaction Metrics (Job, Environment, Relationship)
-  - Salary, Education, Travel, Attrition, etc.
+- **File:** [HR_Analytics.csv](HR_Analytics.csv)
+- **Rows:** ~1,400 employee records
+- **Columns include:** Age, Gender, Marital Status, Years at Company, Job Role, Job / Environment / Relationship Satisfaction, Monthly Income, Education, Business Travel, Attrition
 
----
+## 🛠️ Tools & Skills
 
-## 🛠️ Tools & Skills Used
+Power BI Desktop · DAX (KPIs & measures) · Data Modeling · Data Cleaning & Transformation · Visualisation Design · Interactive Slicers
 
-- Power BI Desktop
-- DAX (for KPIs & Measures)
-- Data Modeling
-- Data Cleaning & Transformation
-- Visualization Design
-- Interactive Slicers and Filters
+## ✅ Work Completed
 
----
+### 1. Data Preparation
+- Imported HR data and renamed columns for readability (e.g. `Monthly_Income` → `Monthly Income`)
+- Corrected data types, removed duplicates
+- Handled nulls with context-aware techniques (e.g. mean imputation for `YearsWithCurrentManager`)
 
-## ✅ Tasks Completed
-
-### 🔹 Task 1: Data Preparation
-- Imported HR data from Excel
-- Renamed columns for readability (e.g., `Monthly_Income` → `Monthly Income`)
-- Corrected data types (categorical vs numeric)
-- Removed duplicates
-- Handled nulls using context-aware techniques (e.g., mean imputation for `YearsWithCurrentManager`)
-
----
-
-### 🔹 Task 2: KPI Creation
-Created **KPI Cards** using DAX for:
+### 2. KPI Creation (DAX)
 - **Total Employees** = COUNT(EmployeeNumber)
 - **Attrition Rate** = (Employees Left / Total Employees) × 100
 - **Average Monthly Income** = AVERAGE(Monthly Income)
 
-All KPIs are formatted with consistent style and placed at the top of the report for quick viewing.
+### 3. Dashboard Visualisations
 
----
-
-### 🔹 Task 3: Dashboard Visualizations
-
-| Visualization | Description |
-|---------------|-------------|
-| Donut Chart | Attrition Rate by Education Field |
-| Clustered Column Chart | Attrition by Age Group |
-| Bar Chart (Horizontal) | Attrition by Salary Slab |
-| Matrix Visual | Job Role vs Job Satisfaction |
-| Line Chart | Years at Company vs Attrition Count |
-| Column Chart | Department vs Number of Employees Left |
-| Slicers | Gender & Department filters |
-| Title | Dashboard header using Text Box: **HR Analytics Dashboard** |
-
----
-
+| Visualisation | Description |
+|---|---|
+| Donut Chart | Attrition rate by education field |
+| Clustered Column Chart | Attrition by age group |
+| Bar Chart | Attrition by salary slab |
+| Matrix | Job role vs job satisfaction |
+| Line Chart | Years at company vs attrition count |
+| Column Chart | Department vs employees left |
+| Slicers | Gender & department filters |
 
 ## 🔍 Key Insights
 
-- Most attrition is seen in early career stages (Age 26–35)
-- education fields (hr and technical) show higher attrition rate
-- Monthly income and job satisfaction are major drivers of retention
+- **Most attrition is in early career stages (age 26–35)** — retention effort should focus here first
+- HR and Technical education fields show higher attrition rates
+- **Monthly income and job satisfaction are major drivers of retention**
+
+## 📁 Repository Structure
+
+| File | Description |
+|---|---|
+| `HR Analytics Dashboard.pbix` | Power BI dashboard |
+| `HR_Analytics.csv` | Source dataset |
+| `hr_analytics_live_demo.mp4` | Dashboard demo video |
 
 ---
 
-
-
+**Author:** Jagan Ambati — Junior Data Analyst
+🌐 [Portfolio](https://bucolic-bavarois-e06cf7.netlify.app) · 💼 [LinkedIn](https://www.linkedin.com/in/ambati-jagan2002/)
