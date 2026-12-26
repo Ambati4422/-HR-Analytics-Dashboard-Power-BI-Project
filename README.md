@@ -1,3 +1,5 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0B1D3A,55:123B7A,100:F5C518&text=HR%20ANALYTICS&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Attrition%20%26%20Retention%20%7C%20Power%20BI%20Dashboard&descAlignY=62&descSize=17&descColor=ffffff" width="100%" />
+
 # 💼 HR Analytics Dashboard — Power BI Project
 
 **Interactive Power BI dashboard on employee attrition, satisfaction, and salary trends — built to help HR reduce turnover with data.**
